@@ -1,0 +1,11 @@
+
+
+Hello Welcome to Python Learning.
+This file open to python file.
+Good Luck
+
+
+Thanks
+Sharif Ahmed Alif
+Software Engineer
+Asian Group
